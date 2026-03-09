@@ -1,0 +1,2 @@
+copy "C:\Users\archu\Downloads\fraud-monitor.jsx" src\fraud-monitor.jsx
+npm start
